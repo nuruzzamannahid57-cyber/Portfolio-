@@ -31,11 +31,30 @@ function ScrubStatement() {
   }, [reduce]);
   return (
     <p ref={ref} className="text-[clamp(1.9rem,4.6vw,4.4rem)] leading-[1.06] font-medium tracking-[-0.045em]" aria-label={STATEMENT}>
-      {STATEMENT.split(' ').map((w, i) => (
-        <span key={i} data-w aria-hidden="true" className={/dashboards|trackers|retention/.test(w) ? 'font-serif font-normal tracking-[-0.02em] italic' : ''}>
-          {w}{' '}
-        </span>
-      ))}
+      {STATEMENT.split(' ').map((w, i) => {
+        // Colour the employer names with their logo colours:
+        // Kansai in logo blue, Nerolac in its signature pink-red, CarryBee Express in golden yellow.
+        const clean = w.replace(/[^A-Za-z]/g, '');
+        const brandColor =
+          clean === 'Kansai'
+            ? 'var(--brand-kansai)'
+            : clean === 'Nerolac'
+              ? 'var(--brand-nerolac)'
+              : clean === 'CarryBee' || clean === 'Express'
+                ? 'var(--brand-carrybee)'
+                : undefined;
+        return (
+          <span
+            key={i}
+            data-w
+            aria-hidden="true"
+            style={brandColor ? { color: brandColor } : undefined}
+            className={/dashboards|trackers|retention/.test(w) ? 'font-serif font-normal tracking-[-0.02em] italic' : ''}
+          >
+            {w}{' '}
+          </span>
+        );
+      })}
     </p>
   );
 }
