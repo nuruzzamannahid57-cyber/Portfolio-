@@ -6,7 +6,7 @@ import SectionLabel from './ui/SectionLabel';
 import Reveal from './ui/Reveal';
 
 const STATEMENT =
-  'I manage 731 key merchant accounts at CarryBee Express — pricing, onboarding, escalations and retention — and build the internal dashboards and trackers that keep the operation running when a spreadsheet no longer can.';
+  'I managed 731 key merchant accounts at CarryBee Express — pricing, onboarding, escalations and retention — and built the internal dashboards and trackers that keep the operation running when a spreadsheet no longer can. Now at Kansai Nerocal Ltd as Executive, Sales Admin.';
 
 /** Oversized statement whose words light up as you scroll past — like a lamp warming up. */
 function ScrubStatement() {
