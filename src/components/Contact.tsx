@@ -72,7 +72,7 @@ export default function Contact() {
         <div className="md:col-span-7">
           <Reveal>
             <p className="max-w-[40ch] text-muted">
-              Key account partnerships, pricing conversations, or an internal tool your team needs — my inbox is open.
+              Sales administration, key account partnerships, pricing conversations, or an internal tool your team needs — my inbox is open.
             </p>
             <Magnetic strength={0.15} className="mt-6 max-w-full">
               <a

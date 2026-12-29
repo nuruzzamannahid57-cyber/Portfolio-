@@ -14,8 +14,11 @@ export const profile = {
     linkedin: 'https://linkedin.com/in/n-nahid922',
     github: 'https://github.com/BossNAHID',
   },
+  /** Current role — joined 3 Jan 2027, after CarryBee Express (left 31 Dec 2026). */
+  currentRole: 'Executive, Sales Admin',
+  currentOrg: 'Kansai Nerocal Ltd',
   /** Rotating hero designations. */
-  roles: ['Key Account Manager', 'Internal Tools Builder', 'Growth & Partnerships', 'Problem Solver'],
+  roles: ['Sales Admin Executive', 'Key Account Manager', 'Internal Tools Builder', 'Problem Solver'],
   availability: 'Open to conversations',
 };
 
@@ -168,15 +171,25 @@ export type TimelineItem = { period: string; title: string; org: string; place?:
 
 export const timeline: TimelineItem[] = [
   {
-    period: 'Jul 2026 — Present',
+    period: 'Jan 2027 — Present',
+    title: 'Executive, Sales Admin',
+    org: 'Kansai Nerocal Ltd',
+    kind: 'Work',
+    points: [
+      'Joined Kansai Nerocal Ltd as Executive, Sales Admin on 3 January 2027.',
+      'Carrying forward experience in sales operations, account management, pricing support and reporting into the new role.',
+    ],
+  },
+  {
+    period: 'Jul 2026 — Dec 2026',
     title: 'Associate, Account Development (Key Account Manager)',
     org: 'CarryBee Express Ltd.',
     place: 'Dhaka',
     kind: 'Work',
     points: [
-      'Manage 731 key merchant and corporate accounts generating about 25,000 parcels a month, as the primary contact for onboarding, pricing, performance reviews and escalations.',
+      'Managed 731 key merchant and corporate accounts generating about 25,000 parcels a month, as the primary contact for onboarding, pricing, performance reviews and escalations.',
       'Negotiated pricing and contracts with 900 accounts, matching rate cards to each merchant’s volume, shipping mix and growth plans.',
-      'Resolve escalations with operations and hub teams by owning each issue from ticket to closure, updating the merchant at every step.',
+      'Resolved escalations with operations and hub teams by owning each issue from ticket to closure, updating the merchant at every step.',
       'Eliminated manual Google Sheets ticket tracking by building IMAS LITE: three connected apps on one API.',
     ],
   },

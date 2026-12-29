@@ -170,7 +170,7 @@ export default function Hero({ ready }: { ready: boolean }) {
           </span>
           Scroll to explore
         </button>
-        <span className="hidden sm:block">Key Account Manager · CarryBee Express</span>
+        <span className="hidden sm:block">{profile.currentRole} · {profile.currentOrg}</span>
         <LocalTime />
       </motion.div>
     </section>
