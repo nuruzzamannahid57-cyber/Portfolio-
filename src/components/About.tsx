@@ -51,6 +51,20 @@ function ScrubStatement() {
             style={brandColor ? { color: brandColor } : undefined}
             className={/dashboards|trackers|retention/.test(w) ? 'font-serif font-normal tracking-[-0.02em] italic' : ''}
           >
+            {clean === 'Kansai' && (
+              <img
+                src="/logos/kansai-nerolac.png"
+                alt=""
+                className="mr-[0.16em] inline-block h-[0.8em] w-auto rounded-[0.1em] align-[-0.1em]"
+              />
+            )}
+            {clean === 'CarryBee' && (
+              <img
+                src="/logos/carrybee-express.jpg"
+                alt=""
+                className="mr-[0.16em] inline-block h-[0.8em] w-auto rounded-[0.1em] align-[-0.1em]"
+              />
+            )}
             {w}{' '}
           </span>
         );
