@@ -38,6 +38,10 @@
   --name-fade: #232323;
   --knob-a: #f2f2f2;
   --knob-b: #8a8a8a;
+  /* Employer logo colours (About statement): Kansai blue, Nerolac pink-red, CarryBee golden yellow. */
+  --brand-kansai: #2e9be6;
+  --brand-nerolac: #f43a68;
+  --brand-carrybee: #ffc400;
   color-scheme: dark;
 }
 
@@ -59,6 +63,10 @@
   --name-fade: #dededa;
   --knob-a: #3a3a3a;
   --knob-b: #0e0e0e;
+  /* Same logo hues, deepened so they stay readable on the light background. */
+  --brand-kansai: #005cb9;
+  --brand-nerolac: #d81e4b;
+  --brand-carrybee: #9a6b00;
   color-scheme: light;
 }
 
