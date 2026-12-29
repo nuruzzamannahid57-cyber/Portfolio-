@@ -1,0 +1,40 @@
+name: Deploy to Cloudflare Workers
+
+# Deploys the built site to the `nahid-portfolio` Worker
+# (nahid-portfolio.nuruzzamannahid.workers.dev) on every push to main.
+#
+# One-time setup (GitHub repo Settings -> Secrets and variables -> Actions):
+#   Secrets:  CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
+#   Variable: CLOUDFLARE_DEPLOY_ENABLED = true
+# Until CLOUDFLARE_DEPLOY_ENABLED is set, this workflow is skipped (green),
+# so merging this file has no effect on production by itself.
+# The token is only ever stored in GitHub Secrets — never commit it.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    if: ${{ vars.CLOUDFLARE_DEPLOY_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
